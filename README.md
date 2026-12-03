@@ -4,7 +4,9 @@
 
 **Mobile App Developer**
 
-![iOS](https://img.shields.io/badge/iOS-27493D?style=flat&logo=apple&logoColor=white) ![Android](https://img.shields.io/badge/Android-23734E?style=flat&logo=android&logoColor=white)
+I build apps for iOS and Android and use Codex to prototype ideas and automate recurring development tasks. Outside of work, I lead GreenEyes, where I work on game design and release planning for our Unity game.
+
+![iOS](https://img.shields.io/badge/iOS-27493D?style=flat&logo=apple&logoColor=white) ![Android](https://img.shields.io/badge/Android-23734E?style=flat&logo=android&logoColor=white) ![Codex](https://img.shields.io/badge/Codex-334155?style=flat)
 
 <p>
   <a href="https://revamp.co.jp/en/about/profile/"><img src="assets/revamp.png" width="16" height="16" alt=""> <strong>Revamp</strong></a> ·&nbsp;Tokyo,&nbsp;Japan ·&nbsp;Nov&nbsp;2026&nbsp;–&nbsp;Present<br>
